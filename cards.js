@@ -20474,5 +20474,23 @@ data-attribute="妖怪 幽霊"
 >
   <img data-src="images/card_19_p (11).jpg" src="placeholder.jpg" decoding="async" />
 </div>
+<div
+  class="card"
+  data-number="10099"
+  data-name="闇市(やみいち)"
+  data-cost="1"
+  data-power="1"
+  data-series="プロモ"
+  data-promo-date="2026年12月21日"
+  data-type="場所札"
+  data-season="秋"
+  data-rare=""
+  data-attribute="うつしよ SSS"
+  data-keyword="合唱 "
+  data-role="召喚時 攻撃時 トップ確認 魂加速 底送り "
+  data-sakka=""
+>
+  <img data-src="images/card_19_p (12).jpg" src="placeholder.jpg" decoding="async" />
+</div>
 
 `;
