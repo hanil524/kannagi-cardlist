@@ -20492,5 +20492,23 @@ data-attribute="妖怪 幽霊"
 >
   <img data-src="images/card_19_p (12).jpg" src="placeholder.jpg" decoding="async" />
 </div>
+<div
+  class="card"
+  data-number="10100"
+  data-name="光(ひかり)"
+  data-cost="0"
+  data-power="1"
+  data-series="プロモ"
+  data-promo-date="2027年1月31日"
+  data-type="場所札"
+  data-season="夏"
+  data-rare=""
+  data-attribute=""
+  data-keyword=""
+  data-role="召喚時 魂加速 攻撃時 直接ダメ "
+  data-sakka=""
+>
+  <img data-src="images/card_19_p (13).jpg" src="placeholder.jpg" decoding="async" />
+</div>
 
 `;
