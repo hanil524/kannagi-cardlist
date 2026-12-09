@@ -20510,5 +20510,59 @@ data-attribute="妖怪 幽霊"
 >
   <img data-src="images/card_19_p (13).jpg" src="placeholder.jpg" decoding="async" />
 </div>
+<div
+  class="card"
+  data-number="10101"
+  data-name="自我の牢獄(じがのろうごく)"
+  data-cost="7"
+  data-power="6"
+  data-series="プロモ"
+  data-promo-date="2027年1月1日"
+  data-type="場所札"
+  data-season="冬"
+  data-rare=""
+  data-attribute="廃施設"
+  data-keyword=""
+  data-role="攻撃時 札除去 "
+  data-sakka=""
+>
+  <img data-src="images/card_19_p (14).jpg" src="placeholder.jpg" decoding="async" />
+</div>
+<div
+  class="card"
+  data-number="10102"
+  data-name="付喪の鉛(つくものなまり)"
+  data-cost="0"
+  data-power="0"
+  data-series="プロモ"
+  data-promo-date="2027年1月1日"
+  data-type="怪異札"
+  data-season="冬"
+  data-rare=""
+  data-attribute="廃車"
+  data-keyword=""
+  data-role="札除去 "
+  data-sakka=""
+>
+  <img data-src="images/card_19_p (15).jpg" src="placeholder.jpg" decoding="async" />
+</div>
+<div
+  class="card"
+  data-number="10103"
+  data-name="レトロゲーム(れとろげーむ)"
+  data-cost="2"
+  data-power="0"
+  data-series="プロモ"
+  data-promo-date="2027年1月1日"
+  data-type="怪異札"
+  data-season="冬"
+  data-rare=""
+  data-attribute="石像"
+  data-keyword=""
+  data-role="魂利用 魂戻し "
+  data-sakka=""
+>
+  <img data-src="images/card_19_p (16).jpg" src="placeholder.jpg" decoding="async" />
+</div>
 
 `;
