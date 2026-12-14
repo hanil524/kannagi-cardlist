@@ -17247,7 +17247,7 @@ data-sakka="marukko"
   data-type="場所札"
   data-season="冬"
   data-rare="エキスパンション"
-  data-attribute="鬼 刀"
+  data-attribute="廃集落 神隠し"
   data-keyword=""
   data-role="常時 ロック"
 >
